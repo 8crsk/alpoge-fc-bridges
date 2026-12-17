@@ -8,6 +8,8 @@ Andrew Sutherland checked Alpöge's statements against their proofs
 ([verification page](https://math.mit.edu/~drew/alpoge-anon-claude/)). Each bridge has the form `Alpöge.Statement → FC.statement`,
 so every result here is **conditional on that check**. The bridges add no mathematics beyond Alpöge's statements.
 
+**Note:** a short write-up is published as [iis:2612.01581](https://isitsolved.com/journal/16e5f30def84) (PDF in `paper/`). It was refereed before publication by a model family different from the drafting agent.
+
 ## Toolchain
 - Lean v4.34.1 with Mathlib `d13f23b723b8a846827a245b89c10fc7d3f11612`, the toolchain Sutherland used.
 - Each `.lean` file is standalone and imports only `Mathlib`. The exception is `Palomar42Compose/` (see below).
