@@ -1,0 +1,16 @@
+Audit/NV/MordellPlaneCurvesNV.lean:104:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Audit/NV/MordellPlaneCurvesNV.lean:120:8: warning: `Finsupp.support_single_ne_zero` has been deprecated: Use `Finsupp.support_single` instead
+'MordellPlaneCurvesNV.place_algebraicNumbers_isEmpty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MordellPlaneCurvesNV.genus_algebraicNumbers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MordellPlaneCurvesNV.not_transcendental_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MordellPlaneCurvesNV.eta_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MordellPlaneCurvesNV.absoluteLogHeight_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MordellPlaneCurvesNV.absoluteLogHeight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 2026-12-16T17:33:05Z

@@ -1,0 +1,6 @@
+'W2Test.hasFullTorsionAction_of_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W2Test.fc_serre_uniformity_of_alpoge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W2Test.fc_of_largeImageAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W2Test.fc_of_strongUniformity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W2Test.fc_of_serreUniformity' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 2026-12-17T05:53:11Z

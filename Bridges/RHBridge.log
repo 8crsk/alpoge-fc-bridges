@@ -1,0 +1,9 @@
+'ERHBridge.eqOn_compl_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHBridge.absNorm_map_ringOfIntegersEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHBridge.card_ideal_absNorm_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHBridge.dedekindZeta_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHBridge.riemannZeta_ne_zero_of_re_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHBridge.fc_riemannHypothesis_of_alpoge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHBridge.zetaZeroCount_eq_zero_of_rh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHBridge.fc_density_hypothesis_of_alpoge' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 2026-12-17T05:50:24Z

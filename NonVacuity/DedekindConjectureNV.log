@@ -1,0 +1,25 @@
+Audit/NV/DedekindConjectureNV.lean:67:33: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Audit/NV/DedekindConjectureNV.lean:126:73: warning: Variable name `s` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _s
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'DedekindConjectureNV.dedekindZeta_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DedekindConjectureNV.dedekindZeta_rat_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DedekindConjectureNV.exists_dedekindZeta_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DedekindConjectureNV.entire_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DedekindConjectureNV.quotient_rat_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DedekindConjectureNV.quotient_rat_g_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DedekindConjectureNV.quotient_rat_rat_forces_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DedekindConjectureNV.quotient_refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DedekindConjectureNV.zeta_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DedekindConjectureNV.compositum_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DedekindConjectureNV.numberField_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DedekindConjectureNV.compositum_hyps_satisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 2026-12-16T17:18:47Z

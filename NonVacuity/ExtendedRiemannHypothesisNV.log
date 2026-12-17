@@ -1,0 +1,20 @@
+Audit/NV/ExtendedRiemannHypothesisNV.lean:59:33: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ExtendedRiemannHypothesisNV.algebraMap_int_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedRiemannHypothesisNV.absNorm_span_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedRiemannHypothesisNV.ideal_eq_span_absNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedRiemannHypothesisNV.card_ideals_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedRiemannHypothesisNV.dedekindZeta_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedRiemannHypothesisNV.dedekindZeta_rat_junk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedRiemannHypothesisNV.eqOn_compl_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedRiemannHypothesisNV.Z_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedRiemannHypothesisNV.riemannZeta_ne_zero_of_re_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ExtendedRiemannHypothesisNV.riemannHypothesis_of_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedRiemannHypothesisNV.rat_numberField' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 2026-12-16T17:37:22Z

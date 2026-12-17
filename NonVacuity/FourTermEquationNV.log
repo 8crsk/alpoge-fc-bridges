@@ -1,0 +1,13 @@
+Audit/NV/FourTermEquationNV.lean:92:20: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+Audit/NV/FourTermEquationNV.lean:153:22: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+Audit/NV/FourTermEquationNV.lean:138:33: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'FourTermEquationNV.count_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourTermEquationNV.valuation_ne_one_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourTermEquationNV.count_support_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourTermEquationNV.heightLe_of_logHeight_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourTermEquationNV.hyps_satisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourTermEquationNV.conclusion_at_trivial_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourTermEquationNV.pair_condition_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 2026-12-16T17:20:10Z

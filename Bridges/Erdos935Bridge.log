@@ -1,0 +1,6 @@
+def FC.Erdos935.parts_iii_statement : Prop :=
+∀ (ℓ : ℕ),
+  2 ≤ ℓ →
+    Filter.Tendsto (fun n => ↑(FC.Erdos367.B 2 (∏ m ∈ Finset.Icc n (n + ℓ), m)) / ↑n ^ (ℓ + 1)) Filter.atTop (nhds 0)
+'Erdos935Bridge.fc_erdos_935_parts_iii_of_alpoge' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 2026-12-17T03:53:17Z

@@ -1,0 +1,14 @@
+Audit/NV/AbcInequalityFieldsNV.lean:153:20: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+'AbcInequalityFieldsNV.sharpInequalityAllDegrees_unfold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbcInequalityFieldsNV.sharpInequalityAt_unfold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbcInequalityFieldsNV.tower_two' depends on axioms: [propext]
+'AbcInequalityFieldsNV.valuation_ne_one_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbcInequalityFieldsNV.logarithmicRadical_support_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbcInequalityFieldsNV.logarithmicRadical_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbcInequalityFieldsNV.absoluteLogHeight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbcInequalityFieldsNV.log_abs_discr_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbcInequalityFieldsNV.absoluteLogHeight_natCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbcInequalityFieldsNV.absoluteLogHeight_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbcInequalityFieldsNV.hyps_satisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbcInequalityFieldsNV.sharpInequalityAt_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 2026-12-16T17:20:09Z

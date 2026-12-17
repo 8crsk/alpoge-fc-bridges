@@ -1,0 +1,4 @@
+def FC.FermatCatalanConjecture.fermat_catalan_statement : Prop :=
+FC.FermatCatalanConjecture.fermatCatalanConjecture
+'FermatCatalanBridge.fc_fermat_catalan_of_alpoge' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 2026-12-17T05:47:55Z

@@ -1,0 +1,12 @@
+'AbcInequalityRationalsNV.abcInequality_unfold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbcInequalityRationalsNV.naturalRadical_eq_radical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbcInequalityRationalsNV.naturalRadical_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbcInequalityRationalsNV.naturalRadical_72' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbcInequalityRationalsNV.tower_one' depends on axioms: [propext]
+'AbcInequalityRationalsNV.tower_three' depends on axioms: [propext]
+'AbcInequalityRationalsNV.hyps_satisfiable' does not depend on any axioms
+'AbcInequalityRationalsNV.not_naturalInequalityAt_zero_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbcInequalityRationalsNV.not_naturalInequalityAt_K_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbcInequalityRationalsNV.naturalInequalityAt_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbcInequalityRationalsNV.statement_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 2026-12-16T17:35:55Z

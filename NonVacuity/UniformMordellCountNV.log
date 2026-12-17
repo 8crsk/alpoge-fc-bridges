@@ -1,0 +1,11 @@
+Audit/NV/UniformMordellCountNV.lean:138:29: warning: `ENat.coe_lt_top` has been deprecated: Use `ENat.natCast_lt_top` instead
+'UniformMordellCountNV.jump_unfold' does not depend on any axioms
+'UniformMordellCountNV.iterate_ge' depends on axioms: [propext, Quot.sound]
+'UniformMordellCountNV.iterate_mono' depends on axioms: [propext, Quot.sound]
+'UniformMordellCountNV.le_jump' depends on axioms: [propext, Quot.sound]
+'UniformMordellCountNV.lt_jump' depends on axioms: [propext, Quot.sound]
+'UniformMordellCountNV.ack_le_degreeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformMordellCountNV.lt_degreeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformMordellCountNV.uniformPoints_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformMordellCountNV.card_point_lt_top_of_uniformPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 2026-12-16T17:28:07Z

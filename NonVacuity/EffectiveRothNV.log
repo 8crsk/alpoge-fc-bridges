@@ -1,0 +1,9 @@
+'EffectiveRothNV.f₀_natDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveRothNV.no_rat_sqrt_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveRothNV.f₀_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveRothNV.f₀_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveRothNV.exists_log_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveRothNV.hyps_satisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveRothNV.conclusion_fails_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveRothNV.threshold_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 2026-12-16T17:35:56Z

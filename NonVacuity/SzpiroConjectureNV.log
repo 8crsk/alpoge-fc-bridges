@@ -1,0 +1,35 @@
+Audit/NV/SzpiroConjectureNV.lean:323:53: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_zero, add_zero, sub_zero, zero_mul, ne_eq, OfNat.ofNat_ne_zero, not_false_eq_true, zero_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SzpiroConjectureNV.overRationals_unfold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureNV.sizeRoot_exponent_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureNV.W37_Δ' depends on axioms: [propext]
+'SzpiroConjectureNV.W37_c₄' depends on axioms: [propext]
+'SzpiroConjectureNV.W37_isGloballyMinimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureNV.overRationals_hyps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureNV.minDiscOrd_set_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureNV.exists_integral_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureNV.val_Δ_le_one_of_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureNV.minDiscOrd_set_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureNV.minDiscOrd_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureNV.minDiscOrd_support_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureNV.logMinDisc_support_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureNV.condExp_support_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureNV.overField_hyps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureNV.valuation_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureNV.one_mem_oggValues_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureNV.W11a3_Δ' depends on axioms: [propext]
+'SzpiroConjectureNV.W11a3_c₄' depends on axioms: [propext]
+'SzpiroConjectureNV.W11a1_Δ' depends on axioms: [propext]
+'SzpiroConjectureNV.W11a1_c₄' depends on axioms: [propext]
+'SzpiroConjectureNV.one_mem_oggValues_11a3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureNV.one_mem_oggValues_11a1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureNV.oggValues_nonempty_11a3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureNV.conductorExponent_le_one_11a3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureNV.conductorExponent_le_one_11a1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureNV.baseChange_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 2026-12-16T17:33:06Z

@@ -1,0 +1,5 @@
+def FC.Erdos52.erdos_52_statement : Prop :=
+∀ (ε : ℝ), 0 < ε → ε < 1 → ∃ C, 0 < C ∧ ∀ (A : Finset ℤ), max ↑(A + A).card ↑(A * A).card ≥ C * ↑A.card ^ (2 - ε)
+'ErdosSzemerediBridge.fc_erdos_52_of_alpoge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosSzemerediBridge.fc_erdos_52_of_alpoge_threeSets' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 2026-12-17T05:46:40Z

@@ -1,0 +1,17 @@
+def FC.Erdos936.EventuallyNotPowerful : (ℕ → ℕ) → Prop :=
+fun a => ∀ᶠ (n : ℕ) in Filter.atTop, ¬FC.Nat.Powerful (a n)
+@[reducible] def FC.Nat.Powerful : ℕ → Prop :=
+FC.Nat.Full 2
+def FC.Erdos936.erdos_936_variants_two_pow_add_one_statement : Prop :=
+FC.Erdos936.EventuallyNotPowerful fun x => 2 ^ x + 1
+def FC.Erdos936.erdos_936_variants_two_pow_sub_one_statement : Prop :=
+FC.Erdos936.EventuallyNotPowerful fun x => 2 ^ x - 1
+def FC.Erdos936.erdos_936_variants_factorial_add_one_statement : Prop :=
+FC.Erdos936.EventuallyNotPowerful fun x => x.factorial + 1
+def FC.Erdos936.erdos_936_variants_factorial_sub_one_statement : Prop :=
+FC.Erdos936.EventuallyNotPowerful fun x => x.factorial - 1
+'Erdos936Bridge.fc_erdos_936_two_pow_add_one_of_alpoge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos936Bridge.fc_erdos_936_two_pow_sub_one_of_alpoge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos936Bridge.fc_erdos_936_factorial_add_one_of_alpoge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos936Bridge.fc_erdos_936_factorial_sub_one_of_alpoge' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 2026-12-17T03:53:16Z

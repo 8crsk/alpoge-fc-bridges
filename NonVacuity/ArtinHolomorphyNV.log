@@ -1,0 +1,7 @@
+'ArtinHolomorphyNV.ρ_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArtinHolomorphyNV.χ_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArtinHolomorphyNV.ρ_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArtinHolomorphyNV.ρ_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArtinHolomorphyNV.artin_hyps_satisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArtinHolomorphyNV.statement_applies' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 2026-12-16T17:33:06Z

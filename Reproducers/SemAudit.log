@@ -1,0 +1,4 @@
+'C3SemAudit.eventuallyNotPowerful_iff_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C3SemAudit.fc_coprime_tfae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C3SemAudit.set_pairwise_collapse_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 2026-12-17T05:51:04Z

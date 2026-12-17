@@ -1,0 +1,9 @@
+'EffectiveRidoutNV.no_rat_sqrt_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveRidoutNV.f₀_natDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveRidoutNV.f₀_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveRidoutNV.f₀_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveRidoutNV.not_ridoutBound_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveRidoutNV.exists_log_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveRidoutNV.hyps_satisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveRidoutNV.ridoutWith_unfold' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 2026-12-16T17:35:56Z

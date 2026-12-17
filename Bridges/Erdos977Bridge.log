@@ -1,0 +1,4 @@
+def FC.Erdos977.erdos_977_variants_factorial_statement : Prop :=
+Filter.Tendsto (fun n => ↑(FC.Nat.maxPrimeFac (n.factorial + 1)) / ↑n) Filter.atTop Filter.atTop
+'Erdos977Bridge.fc_erdos_977_variants_factorial_of_alpoge' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 2026-12-17T03:53:17Z
