@@ -25,10 +25,10 @@ lake env lean Bridges/ErdosSzemerediBridge.lean
 | FC statement | From | Status elsewhere |
 |---|---|---|
 | `Erdos52.erdos_52` (sum-product, ε-form) | `ErdosSzemeredi` | still `research open` in FC; no other formalization found |
-| `erdos_393` and the negation of `variants.infinitely_often_one` | `AbcInequalityRationals` | also via OpenAI's abc (Palomar 2026-12-15-000042) |
+| `erdos_393` and the negation of `variants.infinitely_often_one` | `AbcInequalityRationals` | also via OpenAI's abc (Palomar 2026-12-15-000042); also Sutherland's `FactorialBridge` (from a further theorem of the source) |
 | `erdos_935.parts.iii` | `AbcInequalityRationals` | also Palomar 2026-12-08-000057 |
 | `erdos_936` (2ⁿ±1, n!±1) | `AbcInequalityRationals` | also Palomar 2026-12-15-000038 |
-| `erdos_977.variants.factorial` | `AbcInequalityRationals` | abc-conditional: Palomar 2026-12-09-000033 |
+| `erdos_977.variants.factorial` | `AbcInequalityRationals` | abc-conditional: Palomar 2026-12-09-000033; also Sutherland's `FactorialBridge` |
 | `fermat_catalan` | `AbcInequalityRationals` | abc-conditional: Palomar 2026-12-15-000011 |
 | `HooleyHypothesis a` (all a) | `ExtendedRiemannHypothesis` | feeds Palomar 000042 (Artin under Hooley) |
 | `riemannHypothesis` | `ExtendedRiemannHypothesis` | FC already marks it solved |
@@ -41,6 +41,10 @@ CM theory plus Baker–Heegner–Stark, neither of which is in Mathlib.
 **Artin (`Palomar42Compose/ArtinAlpoge.lean`).** This file composes the Hooley bridge with S. Niedzielski's Palomar entry
 PALOMAR-2026-12-09-000042 to get the four FC Artin statements. It builds inside that entry's project, on Lean v4.35.0 with
 Mathlib 56a00585, not on the toolchain above. `ArtinAlpoge.log` is the compile log (exit 0, standard axioms).
+
+Sutherland's readable edition of the proofs ([AndrewVSutherland/alpoge-anon-claude](https://github.com/AndrewVSutherland/alpoge-anon-claude),
+`further/formal-conjectures/`) independently bridges further theorems of the source to Erdős 393, 935.i, 977.factorial, 208, 145,
+367, 978, Büchi, Erdős–Ulam, `ABC.abc` and others. It does not include Erdős 52.
 
 ## Audit summary (`AUDIT_REPORT.md`)
 - No counterexample, vacuity or junk-value trivialization was found in any of the 41 statements. Six claimed defects were each refuted.

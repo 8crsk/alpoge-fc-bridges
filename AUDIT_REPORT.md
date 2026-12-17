@@ -77,6 +77,8 @@ Notes:
   - So every abc and ERH corollary above already exists, either from OpenAI's abc/ERH or as an abc-conditional proof that composes
     with Sutherland's ABC bridge. The Alpöge bridges here are direct, single-file, std-axiom routes from a second, independently
     verified source. **That redundancy is their whole value; none of them settles anything new.**
+  - Sutherland's readable edition (github.com/AndrewVSutherland/alpoge-anon-claude, `further/formal-conjectures/`, 2026-12-16) bridges further
+    theorems of the same source to Erdős 393, 935.i, 977.factorial and others. It has no Erdős 52 bridge.
   - **Erdős 52** (from `ErdosSzemeredi`): no FC PR or Palomar entry was found. FC main `b8206805` still tags it `research open`.
     **This is the one clearly new settlement**, conditional on Sutherland's check. The conditional Serre bridge (modulo H) also
     has no counterpart that we found.
