@@ -88,7 +88,7 @@ Notes:
 
 - **Artin (4 FC statements: parts.i, parts.ii and the two odd-power variants)** follow from Alpöge ERH, via `HooleyBridge`, then
   Palomar 000042. File: `Palomar42Compose/ArtinAlpoge.lean` (build inside the Palomar 000042 project).
-  - Compiled with std axioms on **000042's own toolchain** (Lean v4.35.0, Mathlib 56a00585): VERIFIED (log), W10.
+  - Compiled with std axioms on **000042's own toolchain** (Lean v4.35.0, Mathlib 56a00585), twice (W10 and orchestrator): PROVED (Lean, std axioms) on that toolchain.
   - OPEN / UNCERTAIN (minor): Alpöge's statement text is re-elaborated on a newer Mathlib than Sutherland checked. Porting 000042 back
     to v4.34.1 needs proof repair.
 - **Density Hypothesis.** `fc_density_hypothesis_of_alpoge` is PROVED, but it assumes N(1/2,T) ≪_ε T^{1+ε}, a classical zero-count bound
@@ -199,4 +199,4 @@ Folders:
 Compile notes:
 - Two audit Lean files failed to compile: C1c's `CarbonVerified.lean` (exit 1) and N9's `SanityCheck.lean` (sorry). Neither is used
   as Lean evidence; those reviewers count only through their written verdicts.
-- `ArtinAlpoge.lean` (Palomar v4.35 toolchain) was compiled once, by W10, and not re-run by the orchestrator.
+- `ArtinAlpoge.lean` (Palomar v4.35 toolchain) was compiled by W10 and recompiled independently by the orchestrator: exit 0, std axioms (`Palomar42Compose/ArtinAlpoge.log`).

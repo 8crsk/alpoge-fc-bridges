@@ -2,4 +2,4 @@
 'SerreUniformityBridge.fc_full_torsion_of_alpoge_nonCM' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SerreUniformityBridge.alpoge_nonCM_of_fc' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SerreUniformityBridge.E37_j_notMem' depends on axioms: [propext, Classical.choice, Quot.sound]
-exit=0 2026-12-17T05:47:17Z
+exit=0 2026-12-17T06:54:43Z

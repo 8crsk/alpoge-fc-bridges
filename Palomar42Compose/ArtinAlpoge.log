@@ -1,0 +1,108 @@
+AlpogeCompose/ArtinAlpoge.lean:112:15: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+AlpogeCompose/ArtinAlpoge.lean:112:34: warning: Variable name `ha'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+AlpogeCompose/ArtinAlpoge.lean:117:21: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+AlpogeCompose/ArtinAlpoge.lean:118:7: warning: Variable name `ha'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+AlpogeCompose/ArtinAlpoge.lean:118:40: warning: Variable name `ha_0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha_0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+AlpogeCompose/ArtinAlpoge.lean:119:7: warning: Variable name `ha_0'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha_0'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+AlpogeCompose/ArtinAlpoge.lean:124:19: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+AlpogeCompose/ArtinAlpoge.lean:124:36: warning: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+AlpogeCompose/ArtinAlpoge.lean:124:66: warning: Variable name `hm₁` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm₁
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+AlpogeCompose/ArtinAlpoge.lean:125:7: warning: Variable name `hm₂` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm₂
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+AlpogeCompose/ArtinAlpoge.lean:125:21: warning: Variable name `hb'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+AlpogeCompose/ArtinAlpoge.lean:130:19: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+AlpogeCompose/ArtinAlpoge.lean:130:36: warning: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+AlpogeCompose/ArtinAlpoge.lean:130:68: warning: Variable name `hm₁` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm₁
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+AlpogeCompose/ArtinAlpoge.lean:131:7: warning: Variable name `hm₂` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm₂
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+AlpogeCompose/ArtinAlpoge.lean:131:21: warning: Variable name `hb'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ERHBridge.eqOn_compl_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERHBridge.fc_of_alpoge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArtinAlpoge.hooleyHypothesis_of_alpoge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArtinAlpoge.fc_artin_primitive_roots_parts_i_of_alpoge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArtinAlpoge.fc_artin_primitive_roots_parts_ii_of_alpoge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArtinAlpoge.fc_artin_primitive_roots_pow_not_modeq_one_of_alpoge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ArtinAlpoge.fc_artin_primitive_roots_pow_modeq_one_of_alpoge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+exit=0 2026-12-17T06:54:53Z

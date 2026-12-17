@@ -4,4 +4,4 @@ def FC.Erdos393.infinitely_often_one_statement : Prop :=
 {n | FC.Erdos393.f n = 1}.Infinite
 'Erdos393Bridge.fc_erdos_393_of_alpoge' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Erdos393Bridge.fc_not_infinitely_often_one_of_alpoge' depends on axioms: [propext, Classical.choice, Quot.sound]
-exit=0 2026-12-17T03:53:16Z
+exit=0 2026-12-17T06:54:01Z
