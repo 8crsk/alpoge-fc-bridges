@@ -20,11 +20,18 @@ lake exe cache get
 lake env lean Bridges/ErdosSzemerediBridge.lean
 ```
 
+## Erdős 52, end to end (`EndToEnd/`)
+
+`EndToEnd/Erdos52EndToEnd.lean` closes the chain for Erdős 52 with no hypotheses. It was compiled inside project 03 of
+Sutherland's edition (commit `91ea0fd9`) after a full build of that project (12,659 jobs), and gives
+`theorem erdos_52_end_to_end : FC.Erdos52.erdos_52_statement`. `#print axioms` lists only `propext`, `Classical.choice`
+and `Quot.sound`. Details are in `EndToEnd/README.md`.
+
 ## Bridges (`Bridges/`)
 
 | FC statement | From | Status elsewhere |
 |---|---|---|
-| `Erdos52.erdos_52` (sum-product, ε-form) | `ErdosSzemeredi` | still `research open` in FC; no other formalization found |
+| `Erdos52.erdos_52` (sum-product, ε-form) | `ErdosSzemeredi` | still `research open` in FC; no other formalization found. **Verified end to end** (`EndToEnd/`) |
 | `erdos_393` and the negation of `variants.infinitely_often_one` | `AbcInequalityRationals` | also via OpenAI's abc (Palomar 2026-12-15-000042); also Sutherland's `FactorialBridge` (from a further theorem of the source) |
 | `erdos_935.parts.iii` | `AbcInequalityRationals` | also Palomar 2026-12-08-000057 |
 | `erdos_936` (2ⁿ±1, n!±1) | `AbcInequalityRationals` | also Palomar 2026-12-15-000038 |

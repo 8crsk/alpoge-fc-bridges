@@ -1,0 +1,6 @@
+def FC.Erdos52.erdos_52_statement : Prop :=
+∀ (ε : ℝ), 0 < ε → ε < 1 → ∃ C, 0 < C ∧ ∀ (A : Finset ℤ), max ↑(A + A).card ↑(A * A).card ≥ C * ↑A.card ^ (2 - ε)
+'ErdosSzemerediProof.theoremProved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'erdos_52_end_to_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'erdos_52_end_to_end_threeSets' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 2026-12-17T15:23:29Z

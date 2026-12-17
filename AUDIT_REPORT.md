@@ -80,7 +80,8 @@ Notes:
   - Sutherland's readable edition (github.com/AndrewVSutherland/alpoge-anon-claude, `further/formal-conjectures/`, 2026-12-16) bridges further
     theorems of the same source to Erdős 393, 935.i, 977.factorial and others. It has no Erdős 52 bridge.
   - **Erdős 52** (from `ErdosSzemeredi`): no FC PR or Palomar entry was found. FC main `b8206805` still tags it `research open`.
-    **This is the one clearly new settlement**, conditional on Sutherland's check. The conditional Serre bridge (modulo H) also
+    **This is the one clearly new settlement.** It is now also PROVED (Lean, std axioms) end to end, with no hypotheses,
+    by compiling the bridge against Alpöge's proof in project 03 of Sutherland's edition (`EndToEnd/`, 2026-12-17). The conditional Serre bridge (modulo H) also
     has no counterpart that we found.
 - **Fidelity.** The fidelity script `tools/check_fidelity.py` found every FC copy verbatim. W10 found a checker bug (now fixed): a binder `(h : T)` was
   rewritten as `T → …` without parentheses, which is wrong when T contains ∀/→. No current bridge has such a binder, and all Artin
