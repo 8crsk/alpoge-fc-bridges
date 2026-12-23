@@ -8,9 +8,9 @@ Andrew Sutherland checked Alpöge's statements against their proofs
 ([verification page](https://math.mit.edu/~drew/alpoge-anon-claude/)). Each bridge has the form `Alpöge.Statement → FC.statement`,
 so every result here is **conditional on that check**. The bridges add no mathematics beyond Alpöge's statements.
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25337659.svg)](https://doi.org/10.5281/zenodo.25337659)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25337658.svg)](https://doi.org/10.5281/zenodo.25337658)
 
-**Note:** a short write-up is published as [iis:2612.01581](https://isitsolved.com/journal/16e5f30def84) and archived on Zenodo, [10.5281/zenodo.25337659](https://doi.org/10.5281/zenodo.25337659) (PDF in `paper/`). It was refereed before publication by a model family different from the drafting agent.
+**Note:** a short write-up is published as [iis:2612.01832](https://isitsolved.com/journal/20db0c132ab3) (version 2, correcting [iis:2612.01581](https://isitsolved.com/journal/16e5f30def84)) and archived on Zenodo, [10.5281/zenodo.25337658](https://doi.org/10.5281/zenodo.25337658) (PDF in `paper/`). It was refereed before publication by a model family different from the drafting agent.
 
 **Correction (2026-12-23):** v1.0 of this repository called Erdős 52 the one new result and said that no other formalization was
 found. That was wrong: jxzd123452's Lean proof is three days older than ours. Our search missed it because it was not on Palomar
