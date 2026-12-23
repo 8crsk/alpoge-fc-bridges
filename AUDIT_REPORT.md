@@ -20,8 +20,9 @@ Labels used throughout:
 
 1. **Bridges, PROVED (Lean, std axioms).** Each theorem has the form `Alpöge.Statement → FC.statement`, so each FC statement is settled
    *conditionally on Sutherland's check of Alpöge's proofs*. Sections 2 and 3 have the full table. The FC statements reached are:
-   - **Erdős 52**, from `ErdosSzemeredi`. No other formalization was found; this is the one clearly new result. Every abc and ERH
-     corollary below already has prior art from OpenAI's abc/ERH or from abc-conditional Palomar entries (§2), so for those the
+   - **Erdős 52**, from `ErdosSzemeredi`. *Corrected 2026-12-23:* this is not a new result. jxzd123452 already had a Lean proof
+     (`jxzd123452/erdos-52-lean`, commits dated 2026-12-14; PALOMAR-2026-12-18-000108), built on OpenAI's modules. Every abc and ERH
+     corollary below also has prior art from OpenAI's abc/ERH or from abc-conditional Palomar entries (§2), so for those the
      Alpöge route is an independent second source.
    - **Erdős 393**, the negation of its "infinitely often 1" variant, **935.iii**, **977** (factorial variant), **936** (all four variants)
      and **Fermat–Catalan**, all from `AbcInequalityRationals`.
@@ -79,8 +80,10 @@ Notes:
     verified source. **That redundancy is their whole value; none of them settles anything new.**
   - Sutherland's readable edition (github.com/AndrewVSutherland/alpoge-anon-claude, `further/formal-conjectures/`, 2026-12-16) bridges further
     theorems of the same source to Erdős 393, 935.i, 977.factorial and others. It has no Erdős 52 bridge.
-  - **Erdős 52** (from `ErdosSzemeredi`): no FC PR or Palomar entry was found. FC main `b8206805` still tags it `research open`.
-    **This is the one clearly new settlement.** It is now also PROVED (Lean, std axioms) end to end, with no hypotheses,
+  - **Erdős 52** (from `ErdosSzemeredi`): no FC PR or Palomar entry was found up to 2026-12-17, and FC main `b8206805` tags it `research open`.
+    *Corrected 2026-12-23:* an earlier version called this the one clearly new settlement. It is not. jxzd123452's Lean proof has commits
+    dated 2026-12-14 and was registered on 2026-12-18 as PALOMAR-2026-12-18-000108. It builds on OpenAI's modules, so the Alpöge route is a
+    second, separate one. That route is PROVED (Lean, std axioms) end to end, with no hypotheses,
     by compiling the bridge against Alpöge's proof in project 03 of Sutherland's edition (`EndToEnd/`, 2026-12-17). The conditional Serre bridge (modulo H) also
     has no counterpart that we found.
 - **Fidelity.** The fidelity script `tools/check_fidelity.py` found every FC copy verbatim. W10 found a checker bug (now fixed): a binder `(h : T)` was

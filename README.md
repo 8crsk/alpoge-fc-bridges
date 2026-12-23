@@ -12,6 +12,10 @@ so every result here is **conditional on that check**. The bridges add no mathem
 
 **Note:** a short write-up is published as [iis:2612.01581](https://isitsolved.com/journal/16e5f30def84) and archived on Zenodo, [10.5281/zenodo.25337659](https://doi.org/10.5281/zenodo.25337659) (PDF in `paper/`). It was refereed before publication by a model family different from the drafting agent.
 
+**Correction (2026-12-23):** v1.0 of this repository called Erdős 52 the one new result and said that no other formalization was
+found. That was wrong: jxzd123452's Lean proof is three days older than ours. Our search missed it because it was not on Palomar
+until 18 December. Nothing in the Lean files changes.
+
 ## Toolchain
 - Lean v4.34.1 with Mathlib `d13f23b723b8a846827a245b89c10fc7d3f11612`, the toolchain Sutherland used.
 - Each `.lean` file is standalone and imports only `Mathlib`. The exception is `Palomar42Compose/` (see below).
@@ -35,7 +39,7 @@ and `Quot.sound`. Details are in `EndToEnd/README.md`.
 
 | FC statement | From | Status elsewhere |
 |---|---|---|
-| `Erdos52.erdos_52` (sum-product, ε-form) | `ErdosSzemeredi` | still `research open` in FC; no other formalization found. **Verified end to end** (`EndToEnd/`) |
+| `Erdos52.erdos_52` (sum-product, ε-form) | `ErdosSzemeredi` | already proved in Lean by [jxzd123452](https://github.com/jxzd123452/erdos-52-lean), on top of OpenAI's modules (commits dated 2026-12-14; [Palomar 2026-12-18-000108](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000108)). This is a second, separate route, **verified end to end** (`EndToEnd/`) |
 | `erdos_393` and the negation of `variants.infinitely_often_one` | `AbcInequalityRationals` | also via OpenAI's abc (Palomar 2026-12-15-000042); also Sutherland's `FactorialBridge` (from a further theorem of the source) |
 | `erdos_935.parts.iii` | `AbcInequalityRationals` | also Palomar 2026-12-08-000057 |
 | `erdos_936` (2ⁿ±1, n!±1) | `AbcInequalityRationals` | also Palomar 2026-12-15-000038 |

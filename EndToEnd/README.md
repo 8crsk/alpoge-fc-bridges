@@ -8,7 +8,11 @@ theorem erdos_52_end_to_end : FC.Erdos52.erdos_52_statement
 --   max ↑(A + A).card ↑(A * A).card ≥ C * ↑A.card ^ (2 - ε)
 ```
 
-It is compiled inside project `03-effective-mordell-skolem-ridout` of
+This is not the first Lean proof of the statement. [jxzd123452/erdos-52-lean](https://github.com/jxzd123452/erdos-52-lean) has commits
+dated 2026-12-14, three days before this build, and is registered as [PALOMAR-2026-12-18-000108](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000108).
+It builds on OpenAI's Lean modules rather than on Alpöge et al.'s proof.
+
+`Erdos52EndToEnd.lean` is compiled inside project `03-effective-mordell-skolem-ridout` of
 [AndrewVSutherland/alpoge-anon-claude](https://github.com/AndrewVSutherland/alpoge-anon-claude) at commit
 `91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14`, which contains Alpöge et al.'s proof `ErdosSzemerediProof.theoremProved` of
 `ErdosSzemeredi.Statement`. The file:
